@@ -1,0 +1,285 @@
+---- Minecraft Crash Report ----
+// Hi. I'm Minecraft, and I'm a crashaholic.
+
+Time: 2026-04-04 19:19:02
+Description: Ticking block entity
+
+java.lang.NullPointerException: Cannot invoke "net.minecraft.class_2487.method_33133()" because the return value of "net.minecraft.class_1799.method_7969()" is null
+	at knot//com.simibubi.create.foundation.utility.NBTProcessors.withUnsafeNBTDiscarded(NBTProcessors.java:109)
+	at knot//com.simibubi.create.content.schematics.requirement.ItemRequirement.of(ItemRequirement.java:112)
+	at knot//com.simibubi.create.content.schematics.SchematicPrinter.getCurrentRequirement(SchematicPrinter.java:246)
+	at knot//com.simibubi.create.content.schematics.cannon.SchematicannonBlockEntity.tickPrinter(SchematicannonBlockEntity.java:385)
+	at knot//com.simibubi.create.content.schematics.cannon.SchematicannonBlockEntity.tick(SchematicannonBlockEntity.java:295)
+	at knot//com.simibubi.create.foundation.blockEntity.SmartBlockEntityTicker.tick(SmartBlockEntityTicker.java:15)
+	at knot//net.minecraft.class_2818$class_5563.method_31703(class_2818.java:662)
+	at knot//net.minecraft.class_2818$class_5564.method_31703(class_2818.java:716)
+	at knot//net.minecraft.class_1937.method_18471(class_1937.java:470)
+	at knot//net.minecraft.class_3218.method_18765(class_3218.java:390)
+	at knot//net.minecraft.server.MinecraftServer.method_3813(MinecraftServer.java:897)
+	at knot//net.minecraft.class_3176.method_3813(class_3176.java:283)
+	at knot//net.minecraft.server.MinecraftServer.method_3748(MinecraftServer.java:824)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:671)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:265)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server thread
+Stacktrace:
+	at knot//com.simibubi.create.foundation.utility.NBTProcessors.withUnsafeNBTDiscarded(NBTProcessors.java:109)
+	at knot//com.simibubi.create.content.schematics.requirement.ItemRequirement.of(ItemRequirement.java:112)
+	at knot//com.simibubi.create.content.schematics.SchematicPrinter.getCurrentRequirement(SchematicPrinter.java:246)
+	at knot//com.simibubi.create.content.schematics.cannon.SchematicannonBlockEntity.tickPrinter(SchematicannonBlockEntity.java:385)
+	at knot//com.simibubi.create.content.schematics.cannon.SchematicannonBlockEntity.tick(SchematicannonBlockEntity.java:295)
+	at knot//com.simibubi.create.foundation.blockEntity.SmartBlockEntityTicker.tick(SmartBlockEntityTicker.java:15)
+	at knot//net.minecraft.class_2818$class_5563.method_31703(class_2818.java:662)
+	at knot//net.minecraft.class_2818$class_5564.method_31703(class_2818.java:716)
+	at knot//net.minecraft.class_1937.method_18471(class_1937.java:470)
+	at knot//net.minecraft.class_3218.method_18765(class_3218.java:390)
+
+-- Block entity being ticked --
+Details:
+	Name: create:schematicannon // com.simibubi.create.content.schematics.cannon.SchematicannonBlockEntity
+	Block: Block{create:schematicannon}
+	Block location: World: (-963,95,707), Section: (at 13,15,3 in -61,5,44; chunk contains blocks -976,-64,704 to -961,319,719), Region: (-2,1; contains chunks -64,32 to -33,63, blocks -1024,-64,512 to -513,319,1023)
+	Block: Block{create:schematicannon}
+	Block location: World: (-963,95,707), Section: (at 13,15,3 in -61,5,44; chunk contains blocks -976,-64,704 to -961,319,719), Region: (-2,1; contains chunks -64,32 to -33,63, blocks -1024,-64,512 to -513,319,1023)
+Stacktrace:
+	at knot//net.minecraft.class_2818$class_5563.method_31703(class_2818.java:662)
+	at knot//net.minecraft.class_2818$class_5564.method_31703(class_2818.java:716)
+	at knot//net.minecraft.class_1937.method_18471(class_1937.java:470)
+	at knot//net.minecraft.class_3218.method_18765(class_3218.java:390)
+	at knot//net.minecraft.server.MinecraftServer.method_3813(MinecraftServer.java:897)
+	at knot//net.minecraft.class_3176.method_3813(class_3176.java:283)
+	at knot//net.minecraft.server.MinecraftServer.method_3748(MinecraftServer.java:824)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:671)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:265)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+
+-- Affected level --
+Details:
+	All players: 2 total; [class_3222['bannie173'/42691, l='ServerLevel[world]', x=1548.85, y=51.23, z=-1907.96], class_3222['majestro_1800'/50529, l='ServerLevel[world]', x=-964.03, y=90.00, z=725.52]]
+	Chunk stats: 7011
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (-96,97,32), Section: (at 0,1,0 in -6,6,2; chunk contains blocks -96,-64,32 to -81,319,47), Region: (-1,0; contains chunks -32,0 to -1,31, blocks -512,-64,0 to -1,319,511)
+	Level time: 16126901 game time, 16729347 day time
+	Level name: world
+	Level game mode: Game mode: survival (ID 0). Hardcore: false. Cheats: false
+	Level weather: Rain time: 12722 (now: false), thunder time: 112241 (now: false)
+	Known server brands: fabric
+	Removed feature flags: 
+	Level was modded: true
+	Level storage version: 0x04ABD - Anvil
+Stacktrace:
+	at knot//net.minecraft.server.MinecraftServer.method_3813(MinecraftServer.java:897)
+	at knot//net.minecraft.class_3176.method_3813(class_3176.java:283)
+	at knot//net.minecraft.server.MinecraftServer.method_3748(MinecraftServer.java:824)
+	at knot//net.minecraft.server.MinecraftServer.method_29741(MinecraftServer.java:671)
+	at knot//net.minecraft.server.MinecraftServer.method_29739(MinecraftServer.java:265)
+	at java.base/java.lang.Thread.run(Thread.java:1516)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 26, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 926624368 bytes (883 MiB) / 3506438144 bytes (3344 MiB) up to 6442450944 bytes (6144 MiB)
+	CPUs: 12
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD Ryzen 5 5600 6-Core Processor              
+	Identifier: AuthenticAMD Family 25 Model 33 Stepping 2
+	Microarchitecture: Zen 3
+	Frequency (GHz): 3.50
+	Number of physical packages: 1
+	Number of physical CPUs: 6
+	Number of logical CPUs: 12
+	Virtual memory max (MB): 29001.95
+	Virtual memory used (MB): 14608.36
+	Swap memory total (MB): 4499.91
+	Swap memory used (MB): 21.07
+	JVM Flags: 2 total; -Xmx6G -Xms3G
+	Fabric Mods: 
+		architectury: Architectury 9.2.14
+		azurelib: AzureLib 2.0.39
+		balm: Balm 7.3.31
+			kuma_api: KumaAPI 20.1.10
+		biomesoplenty: BiomesOPlenty 19.0.0.96
+		block_bots: Block Bots 1.0.1
+		chalk: Chalk 2.2.4
+			com_github_mclegoman_releasetypeutils: releasetypeutils 2.1.0
+			fabric-simplelibs: Simple Fabric Libs 2.0.0
+		chalk-colorful-addon: Chalk: Colorful-Addon 2.1.1+1.19.3
+		chunky: Chunky 1.3.146
+		classicpipes: Classic Pipes 1.0.10
+		cloth-config: Cloth Config v11 11.1.118
+			cloth-basic-math: cloth-basic-math 0.6.1
+		collective: Collective 8.13
+		computercraft: CC: Tweaked 1.114.0
+			cc_tweaked_cobalt: cobalt 0.9.5
+			com_electronwill_night-config_core: core 3.6.7
+			com_electronwill_night-config_toml: toml 3.6.7
+			com_jcraft_jzlib: jzlib 1.1.3
+			io_netty_netty-codec-http: netty-codec-http 4.1.82
+			io_netty_netty-codec-socks: netty-codec-socks 4.1.82
+			io_netty_netty-handler-proxy: netty-handler-proxy 4.1.82
+		copycats: Create: Copycats+ 1.20.1-1.2.6
+		create: Create 0.5.1-d-build.1161+mc1.20.1
+			com_google_code_findbugs_jsr305: jsr305 3.0.2
+			milk: Milk Lib 1.2.60
+				dripstone_fluid_lib: Dripstone Fluid Lib 3.0.2
+			porting_lib_accessors: Porting Lib Accessors 2.1.1127+1.20
+			porting_lib_base: Porting Lib Base 2.1.1127+1.20
+				porting_lib_lazy_registration: Porting Lib Lazy Register 2.1.1127+1.20
+				porting_lib_utility: Porting Lib Utility 2.1.1127+1.20
+			porting_lib_brewing: Porting Lib Brewing 2.1.1127+1.20
+			porting_lib_client_events: Porting Lib Client Events 2.1.1127+1.20
+			porting_lib_entity: Porting Lib Entity 2.1.1127+1.20
+				porting_lib_mixin_extensions: Porting Lib Mixin Extensions 2.1.1127+1.20
+			porting_lib_extensions: Porting Lib Extensions 2.1.1127+1.20
+				porting_lib_attributes: Porting Lib Attributes 2.1.1127+1.20
+				porting_lib_common: Porting Lib Common 2.1.1127+1.20
+			porting_lib_fake_players: Porting Lib Fake Players 2.1.1127+1.20
+			porting_lib_models: Porting Lib Models 2.1.1127+1.20
+			porting_lib_networking: Porting Lib Networking 2.1.1127+1.20
+			porting_lib_obj_loader: Porting Lib Obj Loader 2.1.1127+1.20
+				porting_lib_model_loader: Porting Lib Model Loader 2.1.1127+1.20
+			porting_lib_tags: Porting Lib Tags 3.0
+			porting_lib_tool_actions: Porting Lib Tool Actions 2.1.1127+1.20
+			porting_lib_transfer: Porting Lib Transfer 2.1.1127+1.20
+				porting_lib_core: Porting Lib Core 2.1.1127+1.20
+				porting_lib_gametest: Porting Lib GameTest 2.1.1127+1.20
+			reach-entity-attributes: Reach Entity Attributes 2.4.0
+			registrate-fabric: Registrate for Fabric 1.3.62-MC1.20.1
+				porting_lib_data: Porting Lib Data 2.1.1090+1.20
+				porting_lib_model_generators: Porting Lib Model Generators 2.1.1090+1.20
+					porting_lib_model_materials: Porting Lib Model Materials 2.1.1090+1.20
+		create_copper_and_zinc: Create: Copper and Zinc 1.6.0
+		create_ltab: Create: Let The Adventure Begin 2.7.0
+		create_structures: Create: Structures 1.1.0
+		create_ultimate_factory: Create: Ultimate Factory 1.6.0
+		createaddition: Create Crafts & Additions 1.2.1c
+		createdeco: Create Deco 2.0.0-fabric-1.20.1
+		createutilities: Create Utilities 0.1.3+1.20.1
+		creativecore: CreativeCore 2.10.28
+			net_minecraftforge_eventbus: eventbus 6.0.3
+		ctov: ChoiceTheorem's Overhauled Village 3.4.14
+		decocraft_nature: DecoCraft Nature 1.0.6
+		decorative_blocks: Decorative Blocks 4.1.3
+		dragon_mounts: Dragon Mounts: SoW Edition 1.4
+		emi: EMI 1.0.27+1.20.1+fabric
+		enhanced_quarries: Enhanced Quarries 1.20-1.3.5
+		estrogen: Create: Estrogen 4.1.0+1.20.1-fabric
+			jukeboxfix: Jukeboxfix 1.0.0+1.20.1
+		extendedgears: Extended Cogwheels 2.1.0-1.20.1-0.5.1.c-fabric
+		fabric-api: Fabric API 0.88.1+1.20.1
+			fabric-api-lookup-api-v1: Fabric API Lookup API (v1) 1.6.35+4d8536c977
+			fabric-biome-api-v1: Fabric Biome API (v1) 13.0.10+b3afc78b77
+			fabric-block-api-v1: Fabric Block API (v1) 1.0.10+92a0d36777
+			fabric-block-view-api-v2: Fabric BlockView API (v2) 1.0.0+92a0d36777
+			fabric-command-api-v1: Fabric Command API (v1) 1.2.33+f71b366f77
+			fabric-command-api-v2: Fabric Command API (v2) 2.2.12+b3afc78b77
+			fabric-commands-v0: Fabric Commands (v0) 0.2.50+df3654b377
+			fabric-containers-v0: Fabric Containers (v0) 0.1.63+df3654b377
+			fabric-content-registries-v0: Fabric Content Registries (v0) 4.0.9+b3afc78b77
+			fabric-convention-tags-v1: Fabric Convention Tags 1.5.4+a1a980da77
+			fabric-crash-report-info-v1: Fabric Crash Report Info (v1) 0.2.18+aeb40ebe77
+			fabric-data-generation-api-v1: Fabric Data Generation API (v1) 12.2.2+1e61dba177
+			fabric-dimensions-v1: Fabric Dimensions API (v1) 2.1.53+8536527b77
+			fabric-entity-events-v1: Fabric Entity Events (v1) 1.5.22+b3afc78b77
+			fabric-events-interaction-v0: Fabric Events Interaction (v0) 0.6.1+e91849a877
+			fabric-events-lifecycle-v0: Fabric Events Lifecycle (v0) 0.2.62+df3654b377
+			fabric-game-rule-api-v1: Fabric Game Rule API (v1) 1.0.38+b04edc7a77
+			fabric-item-api-v1: Fabric Item API (v1) 2.1.27+b3afc78b77
+			fabric-item-group-api-v1: Fabric Item Group API (v1) 4.0.10+23d9108177
+			fabric-lifecycle-events-v1: Fabric Lifecycle Events (v1) 2.2.21+b3afc78b77
+			fabric-loot-api-v2: Fabric Loot API (v2) 1.1.39+b3afc78b77
+			fabric-loot-tables-v1: Fabric Loot Tables (v1) 1.1.43+9e7660c677
+			fabric-message-api-v1: Fabric Message API (v1) 5.1.7+3265161977
+			fabric-mining-level-api-v1: Fabric Mining Level API (v1) 2.1.49+b3afc78b77
+			fabric-networking-v0: Fabric Networking (v0) 0.3.50+df3654b377
+			fabric-object-builder-api-v1: Fabric Object Builder API (v1) 11.1.1+6beca84877
+			fabric-particles-v1: Fabric Particles (v1) 1.1.1+201a23a077
+			fabric-recipe-api-v1: Fabric Recipe API (v1) 1.0.20+b3afc78b77
+			fabric-registry-sync-v0: Fabric Registry Sync (v0) 2.3.2+4df89eb277
+			fabric-rendering-data-attachment-v1: Fabric Rendering Data Attachment (v1) 0.3.36+92a0d36777
+			fabric-rendering-fluids-v1: Fabric Rendering Fluids (v1) 3.0.27+b3afc78b77
+			fabric-resource-conditions-api-v1: Fabric Resource Conditions API (v1) 2.3.5+ea08f9d877
+			fabric-screen-handler-api-v1: Fabric Screen Handler API (v1) 1.3.29+b3afc78b77
+			fabric-transfer-api-v1: Fabric Transfer API (v1) 3.3.1+195226a777
+			fabric-transitive-access-wideners-v1: Fabric Transitive Access Wideners (v1) 4.3.0+6c31357e77
+		fabricloader: Fabric Loader 0.18.4
+			mixinextras: MixinExtras 0.5.0
+		ferritecore: FerriteCore 6.0.1
+		fishingparadise: Fishing Paradise 1.1
+		forgeconfigapiport: Forge Config API Port 8.0.0
+		glitchcore: GlitchCore 0.0.1.1
+			net_jodah_typetools: typetools 0.6.3
+		grapplemod: Grappling Hook Mod 1.20-v1.8
+		java: Java HotSpot(TM) 64-Bit Server VM 26
+		journeymap: Journeymap 5.10.3
+			journeymap-api-fabric: JourneyMap API 1.20-1.9-fabric-SNAPSHOT
+		jupiter: Jupiter 2.3.1
+			fabric-api-base: Fabric API Base 0.4.32+1802ada577
+			fabric-networking-api-v1: Fabric Networking API (v1) 1.3.14+a158aa0477
+			fabric-resource-loader-v0: Fabric Resource Loader (v0) 0.11.12+fb82e9d777
+		koalalib: Koala Lib 1.2.9.6
+		lithium: Lithium 0.11.2
+		lithostitched: Lithostitched 1.4.7
+		mcpitanlibarch: MCPitanLib 1.6.9-1.20.1-fabric
+			org_yaml_snakeyaml: snakeyaml 2.0
+		memoryleakfix: Memory Leak Fix 1.1.5
+		midnightlib: MidnightLib 1.4.1
+		minecraft: Minecraft 1.20.1
+		modern_industrialization: Modern Industrialization 1.8.6
+			magna: Magna 1.10.1+1.20.1
+				omega-config: OmegaConfig 1.0.8
+			patchouli: Patchouli 1.20.1-81-FABRIC
+				fiber: fiber 0.23.0-2
+			playerabilitylib: Pal 1.8.0
+			team_reborn_energy: Energy 3.0.0
+		mr_create_builders: Create builders 2.0
+		mr_create_justarecipe: Create: JustARecipe 0.3.5
+		mr_netherracked: Netherracked 1.0.0
+		numismatic-overhaul: Numismatic Overhaul 0.2.18+1.20
+			cardinal-components-base: Cardinal Components API (base) 5.2.1
+			cardinal-components-entity: Cardinal Components API (entities) 5.2.1
+			stacc: Stacc 1.7.0
+		owo: oωo 0.11.2+1.20
+			blue_endless_jankson: jankson 1.2.2
+		plasmovoice: Plasmo Voice 2.1.8
+			fabric-permissions-api-v0: fabric-permissions-api 0.3.1
+		platform: Platform 1.2.11.3
+		railways: Create: Steam 'n' Rails 1.5.0+fabric-mc1.20.1-build.15
+			mm: Manningham Mills 2.3
+		reborncore: Reborn Core 5.8.14
+		techreborn: Tech Reborn 5.8.14
+		tectonic: Tectonic 3.0.1
+		terrablender: TerraBlender 3.0.1.10
+		terralith: Terralith 2.5.4
+		treeharvester: Tree Harvester 9.1
+		trinkets: Trinkets 3.7.2
+		vanillabackport: VanillaBackport 1.1.5.1
+		waystones: Waystones 14.1.13
+		wildfire_gender: Wildfire's Female Gender Mod 1.20-3.0.1
+		worldedit: WorldEdit 7.2.15+6463-5ca4dff
+		yet_another_config_lib_v3: YetAnotherConfigLib 3.5.0+1.20.1-fabric
+			com_twelvemonkeys_common_common-image: common-image 3.10.0
+			com_twelvemonkeys_common_common-io: common-io 3.10.0
+			com_twelvemonkeys_common_common-lang: common-lang 3.10.0
+			com_twelvemonkeys_imageio_imageio-core: imageio-core 3.10.0
+			com_twelvemonkeys_imageio_imageio-metadata: imageio-metadata 3.10.0
+			com_twelvemonkeys_imageio_imageio-webp: imageio-webp 3.10.0
+			org_quiltmc_parsers_gson: gson 0.2.1
+			org_quiltmc_parsers_json: json 0.2.1
+	Server Running: true
+	Player Count: 2 / 20; [class_3222['bannie173'/42691, l='ServerLevel[world]', x=1548.85, y=51.23, z=-1907.96], class_3222['majestro_1800'/50529, l='ServerLevel[world]', x=-964.03, y=90.00, z=725.52]]
+	Data Packs: vanilla, fabric, lithostitched:breaks_seed_parity, tectonic:tectonic (incompatible), tectonic/tectonic/overlay.mod, tectonic/tectonic/overlay.terratonic
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	Is Modded: Definitely; Server brand changed to 'fabric'
+	Type: Dedicated Server (map_server.txt)

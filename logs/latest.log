@@ -1,0 +1,798 @@
+[21:39:19] [main/INFO]: Loading Minecraft 1.20.1 with Fabric Loader 0.18.4
+[21:39:19] [ForkJoinPool-1-worker-7/WARN]: Mod createaddition uses the version 1.2.1c which isn't compatible with Loader's extended semantic version format (Could not parse version number component '1c'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[21:39:19] [ForkJoinPool-1-worker-11/WARN]: The mod "oxygen_critical" contains invalid entries in its mod json:
+- Unsupported root entry "accesswidener" at line 33 column 18
+[21:39:19] [main/WARN]: Warnings were found!
+ - Mod 'Grappling Hook Mod' (grapplemod) 1.20-v1.8 recommends version 7.1.0 or later of modmenu, which is disabled for this environment (client/server only)!
+	 - You should install version 7.1.0 or later of modmenu for the optimal experience.
+[21:39:19] [main/INFO]: Loading 172 mods:
+	- architectury 9.2.14
+	- azurelib 2.0.39
+	- balm 7.3.31
+	   \-- kuma_api 20.1.10
+	- biomesoplenty 19.0.0.96
+	- block_bots 1.0.1
+	- chalk 2.2.4
+	   |-- com_github_mclegoman_releasetypeutils 2.1.0
+	   \-- fabric-simplelibs 2.0.0
+	- chalk-colorful-addon 2.1.1+1.19.3
+	- chunky 1.3.146
+	- classicpipes 1.0.10
+	- cloth-config 11.1.118
+	   \-- cloth-basic-math 0.6.1
+	- collective 8.13
+	- computercraft 1.114.0
+	   |-- cc_tweaked_cobalt 0.9.5
+	   |-- com_electronwill_night-config_core 3.6.7
+	   |-- com_electronwill_night-config_toml 3.6.7
+	   |-- com_jcraft_jzlib 1.1.3
+	   |-- io_netty_netty-codec-http 4.1.82
+	   |-- io_netty_netty-codec-socks 4.1.82
+	   \-- io_netty_netty-handler-proxy 4.1.82
+	- copycats 1.20.1-1.2.6
+	- create 0.5.1-d-build.1161+mc1.20.1
+	   |-- com_google_code_findbugs_jsr305 3.0.2
+	   |-- flywheel 0.6.9-1
+	   |-- milk 1.2.60
+	   |    \-- dripstone_fluid_lib 3.0.2
+	   |-- porting_lib_accessors 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_base 2.1.1127+1.20
+	   |    |-- porting_lib_attributes 2.1.1127+1.20
+	   |    |-- porting_lib_common 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    |-- porting_lib_gametest 2.1.1127+1.20
+	   |    |-- porting_lib_lazy_registration 2.1.1127+1.20
+	   |    \-- porting_lib_utility 2.1.1127+1.20
+	   |-- porting_lib_brewing 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_client_events 2.1.1127+1.20
+	   |    |-- mm 2.3
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_entity 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    |-- porting_lib_gametest 2.1.1127+1.20
+	   |    \-- porting_lib_mixin_extensions 2.1.1127+1.20
+	   |-- porting_lib_extensions 2.1.1127+1.20
+	   |    |-- porting_lib_attributes 2.1.1127+1.20
+	   |    |-- porting_lib_common 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_fake_players 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_models 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    |-- porting_lib_gametest 2.1.1127+1.20
+	   |    \-- porting_lib_model_loader 2.1.1127+1.20
+	   |-- porting_lib_networking 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_obj_loader 2.1.1127+1.20
+	   |    |-- porting_lib_attributes 2.1.1127+1.20
+	   |    |-- porting_lib_common 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    |-- porting_lib_gametest 2.1.1127+1.20
+	   |    \-- porting_lib_model_loader 2.1.1127+1.20
+	   |-- porting_lib_tags 3.0
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_tool_actions 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- porting_lib_transfer 2.1.1127+1.20
+	   |    |-- porting_lib_core 2.1.1127+1.20
+	   |    \-- porting_lib_gametest 2.1.1127+1.20
+	   |-- reach-entity-attributes 2.4.0
+	   \-- registrate-fabric 1.3.62-MC1.20.1
+	        |-- porting_lib_data 2.1.1090+1.20
+	        \-- porting_lib_model_generators 2.1.1090+1.20
+	             \-- porting_lib_model_materials 2.1.1090+1.20
+	- create_copper_and_zinc 1.6.0
+	- create_ltab 2.7.0
+	- create_structures 1.1.0
+	- create_ultimate_factory 1.6.0
+	- createaddition 1.2.1c
+	- createdeco 2.0.0-fabric-1.20.1
+	- createutilities 0.1.3+1.20.1
+	- creativecore 2.10.28
+	   \-- net_minecraftforge_eventbus 6.0.3
+	- ctov 3.4.14
+	- decocraft_nature 1.0.6
+	   \-- essential_partner_mod 1.0.0
+	- decorative_blocks 4.1.3
+	- dragon_mounts 1.4
+	- emi 1.0.27+1.20.1+fabric
+	- enhanced_quarries 1.20-1.3.5
+	- estrogen 4.1.0+1.20.1-fabric
+	   |-- jukeboxfix 1.0.0+1.20.1
+	   \-- porting_lib_transfer 2.1.1127+1.20
+	        |-- porting_lib_core 2.1.1127+1.20
+	        \-- porting_lib_gametest 2.1.1127+1.20
+	- extendedgears 2.1.0-1.20.1-0.5.1.c-fabric
+	- fabric-api 0.88.1+1.20.1
+	   |-- fabric-api-lookup-api-v1 1.6.35+4d8536c977
+	   |-- fabric-biome-api-v1 13.0.10+b3afc78b77
+	   |-- fabric-block-api-v1 1.0.10+92a0d36777
+	   |-- fabric-block-view-api-v2 1.0.0+92a0d36777
+	   |-- fabric-blockrenderlayer-v1 1.1.40+b3afc78b77
+	   |-- fabric-client-tags-api-v1 1.1.1+97bb207577
+	   |-- fabric-command-api-v1 1.2.33+f71b366f77
+	   |-- fabric-command-api-v2 2.2.12+b3afc78b77
+	   |-- fabric-commands-v0 0.2.50+df3654b377
+	   |-- fabric-containers-v0 0.1.63+df3654b377
+	   |-- fabric-content-registries-v0 4.0.9+b3afc78b77
+	   |-- fabric-convention-tags-v1 1.5.4+a1a980da77
+	   |-- fabric-crash-report-info-v1 0.2.18+aeb40ebe77
+	   |-- fabric-data-generation-api-v1 12.2.2+1e61dba177
+	   |-- fabric-dimensions-v1 2.1.53+8536527b77
+	   |-- fabric-entity-events-v1 1.5.22+b3afc78b77
+	   |-- fabric-events-interaction-v0 0.6.1+e91849a877
+	   |-- fabric-events-lifecycle-v0 0.2.62+df3654b377
+	   |-- fabric-game-rule-api-v1 1.0.38+b04edc7a77
+	   |-- fabric-item-api-v1 2.1.27+b3afc78b77
+	   |-- fabric-item-group-api-v1 4.0.10+23d9108177
+	   |-- fabric-key-binding-api-v1 1.0.36+fb8d95da77
+	   |-- fabric-keybindings-v0 0.2.34+df3654b377
+	   |-- fabric-lifecycle-events-v1 2.2.21+b3afc78b77
+	   |-- fabric-loot-api-v2 1.1.39+b3afc78b77
+	   |-- fabric-loot-tables-v1 1.1.43+9e7660c677
+	   |-- fabric-message-api-v1 5.1.7+3265161977
+	   |-- fabric-mining-level-api-v1 2.1.49+b3afc78b77
+	   |-- fabric-model-loading-api-v1 1.0.2+709a987177
+	   |-- fabric-models-v0 0.4.1+9386d8a777
+	   |-- fabric-networking-v0 0.3.50+df3654b377
+	   |-- fabric-object-builder-api-v1 11.1.1+6beca84877
+	   |-- fabric-particles-v1 1.1.1+201a23a077
+	   |-- fabric-recipe-api-v1 1.0.20+b3afc78b77
+	   |-- fabric-registry-sync-v0 2.3.2+4df89eb277
+	   |-- fabric-renderer-api-v1 3.1.3+92a0d36777
+	   |-- fabric-renderer-indigo 1.4.3+6bdb2ed077
+	   |-- fabric-renderer-registries-v1 3.2.45+df3654b377
+	   |-- fabric-rendering-data-attachment-v1 0.3.36+92a0d36777
+	   |-- fabric-rendering-fluids-v1 3.0.27+b3afc78b77
+	   |-- fabric-rendering-v0 1.1.48+df3654b377
+	   |-- fabric-rendering-v1 3.0.7+b3afc78b77
+	   |-- fabric-resource-conditions-api-v1 2.3.5+ea08f9d877
+	   |-- fabric-screen-api-v1 2.0.7+b3afc78b77
+	   |-- fabric-screen-handler-api-v1 1.3.29+b3afc78b77
+	   |-- fabric-sound-api-v1 1.0.12+b3afc78b77
+	   |-- fabric-transfer-api-v1 3.3.1+195226a777
+	   \-- fabric-transitive-access-wideners-v1 4.3.0+6c31357e77
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- ferritecore 6.0.1
+	- fishingparadise 1.1
+	- forgeconfigapiport 8.0.0
+	- glitchcore 0.0.1.1
+	   |-- com_electronwill_night-config_core 3.6.7
+	   |-- com_electronwill_night-config_toml 3.6.7
+	   \-- net_jodah_typetools 0.6.3
+	- grapplemod 1.20-v1.8
+	- java 26
+	- journeymap 5.10.3
+	   \-- journeymap-api-fabric 1.20-1.9-fabric-SNAPSHOT
+	- jupiter 2.3.1
+	   |-- fabric-api-base 0.4.32+1802ada577
+	   |-- fabric-networking-api-v1 1.3.14+a158aa0477
+	   \-- fabric-resource-loader-v0 0.11.12+fb82e9d777
+	- koalalib 1.2.9.6
+	- lithium 0.11.2
+	- lithostitched 1.4.7
+	- mcpitanlibarch 1.6.9-1.20.1-fabric
+	   \-- org_yaml_snakeyaml 2.0
+	- memoryleakfix 1.1.5
+	- midnightlib 1.4.1
+	- minecraft 1.20.1
+	- modern_industrialization 1.8.6
+	   |-- magna 1.10.1+1.20.1
+	   |    \-- omega-config 1.0.8
+	   |-- noindium 1.1.0+1.20
+	   |-- patchouli 1.20.1-81-FABRIC
+	   |    \-- fiber 0.23.0-2
+	   |-- playerabilitylib 1.8.0
+	   \-- team_reborn_energy 3.0.0
+	- mr_create_builders 2.0
+	- mr_create_justarecipe 0.3.5
+	- mr_netherracked 1.0.0
+	- numismatic-overhaul 0.2.18+1.20
+	   |-- cardinal-components-base 5.2.1
+	   |-- cardinal-components-entity 5.2.1
+	   \-- stacc 1.7.0
+	- owo 0.11.2+1.20
+	   \-- blue_endless_jankson 1.2.2
+	- plasmovoice 2.1.8
+	   \-- fabric-permissions-api-v0 0.3.1
+	- platform 1.2.11.3
+	- railways 1.5.0+fabric-mc1.20.1-build.15
+	   \-- mm 2.3
+	- reborncore 5.8.14
+	   \-- team_reborn_energy 3.0.0
+	- techreborn 5.8.14
+	   \-- team_reborn_energy 3.0.0
+	- tectonic 3.0.1
+	- terrablender 3.0.1.10
+	   |-- com_electronwill_night-config_core 3.6.7
+	   \-- com_electronwill_night-config_toml 3.6.7
+	- terralith 2.5.4
+	- treeharvester 9.1
+	- trinkets 3.7.2
+	- vanillabackport 1.1.5.1
+	- waystones 14.1.13
+	- wildfire_gender 1.20-3.0.1
+	- worldedit 7.2.15+6463-5ca4dff
+	- yet_another_config_lib_v3 3.5.0+1.20.1-fabric
+	   |-- com_twelvemonkeys_common_common-image 3.10.0
+	   |-- com_twelvemonkeys_common_common-io 3.10.0
+	   |-- com_twelvemonkeys_common_common-lang 3.10.0
+	   |-- com_twelvemonkeys_imageio_imageio-core 3.10.0
+	   |-- com_twelvemonkeys_imageio_imageio-metadata 3.10.0
+	   |-- com_twelvemonkeys_imageio_imageio-webp 3.10.0
+	   |-- org_quiltmc_parsers_gson 0.2.1
+	   \-- org_quiltmc_parsers_json 0.2.1
+[21:39:19] [main/WARN]: Found 2 non-fabric mods:
+	- trading_floor-forge-1.20.1-2.0.5.jar
+	- OptiFine-1.20.1_HD_U_I6_pre6.jar
+[21:39:19] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/G:/minicraft/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[21:39:19] [main/INFO]: Compatibility level set to JAVA_16
+[21:39:19] [main/INFO]: Compatibility level set to JAVA_17
+[21:39:19] [main/WARN]: Reference map 'createdeco-fabric-refmap.json' for createdeco.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:39:19] [main/WARN]: Reference map 'createdeco-common-refmap.json' for createdeco-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:39:19] [main/WARN]: Reference map '[common]ctov-common-refmap.json' for ctov-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:39:19] [main/WARN]: Reference map 'Estrogen-fabric-refmap.json' for estrogen.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:39:19] [main/WARN]: Reference map 'extendedgears-fabric-refmap.json' for extendedgears.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:39:19] [main/INFO]: Loaded configuration file for Lithium: 115 options available, 2 override(s) found
+[21:39:19] [main/WARN]: Reference map 'memoryleakfix-fabric-1.17+-fabric-refmap.json' for memoryleakfix-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[21:39:20] [main/WARN]: Error loading class: io/vram/frex/base/renderer/context/render/EntityBlockRenderContext (java.lang.ClassNotFoundException: io/vram/frex/base/renderer/context/render/EntityBlockRenderContext)
+[21:39:20] [main/WARN]: @Mixin target io.vram.frex.base.renderer.context.render.EntityBlockRenderContext was not found porting_lib_base.mixins.json:client.frex.EntityBlockRenderContextMixin from mod porting_lib_base
+[21:39:20] [main/WARN]: Error loading class: com/firemerald/additionalplacements/common/ConfigCommon (java.lang.ClassNotFoundException: com/firemerald/additionalplacements/common/ConfigCommon)
+[21:39:20] [main/WARN]: Error loading class: com/firemerald/additionalplacements/block/AdditionalPlacementBlock (java.lang.ClassNotFoundException: com/firemerald/additionalplacements/block/AdditionalPlacementBlock)
+[21:39:20] [main/WARN]: @Mixin target com.firemerald.additionalplacements.block.AdditionalPlacementBlock was not found copycats-common.mixins.json:compat.additionalplacements.PlacementBlockMixin from mod copycats
+[21:39:20] [main/WARN]: Error loading class: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults (java.lang.ClassNotFoundException: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults)
+[21:39:20] [main/WARN]: Error loading class: me/jellysquid/mods/sodium/client/render/chunk/compile/pipeline/BlockOcclusionCache (java.lang.ClassNotFoundException: me/jellysquid/mods/sodium/client/render/chunk/compile/pipeline/BlockOcclusionCache)
+[21:39:20] [main/WARN]: Error loading class: net/minecraft/class_293 (java.lang.ClassNotFoundException: net/minecraft/class_293)
+[21:39:20] [main/WARN]: @Mixin target net.minecraft.class_293 was not found creativecore.fabric.mixins.json:VertexFormatMixin from mod creativecore
+[21:39:20] [main/WARN]: Error loading class: net/minecraft/class_906 (java.lang.ClassNotFoundException: net/minecraft/class_906)
+[21:39:20] [main/WARN]: @Mixin target net.minecraft.class_906 was not found fishingparadise.mixins.json:FishingBobberRendererMixin from mod fishingparadise
+[21:39:20] [main/WARN]: Force-disabling mixin 'alloc.blockstate.StateMixin' as rule 'mixin.alloc.blockstate' (added by mods [ferritecore]) disables it and children
+[21:39:20] [main/WARN]: Force-enabling mixin 'block.hopper.worldedit_compat.WorldChunkMixin' as rule 'mixin.block.hopper.worldedit_compat' (added by mods [lithium-fabric]) enables it
+[21:39:20] [main/WARN]: Error loading class: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage)
+[21:39:20] [main/WARN]: Error loading class: net/minecraft/class_5616 (java.lang.ClassNotFoundException: net/minecraft/class_5616)
+[21:39:20] [main/WARN]: @Mixin target net.minecraft.class_5616 was not found registrate-fabric.mixins.json:accessor.BlockEntityRenderersAccessor from mod registrate-fabric
+[21:39:20] [main/WARN]: Error loading class: net/mehvahdjukaar/moonlight/api/set/leaves/LeavesType (java.lang.ClassNotFoundException: net/mehvahdjukaar/moonlight/api/set/leaves/LeavesType)
+[21:39:20] [main/WARN]: Error loading class: net/mehvahdjukaar/moonlight/api/set/wood/WoodType (java.lang.ClassNotFoundException: net/mehvahdjukaar/moonlight/api/set/wood/WoodType)
+[21:39:20] [main/INFO]: [MemoryLeakFix] Will be applying 1 memory leak fixes!
+[21:39:20] [main/INFO]: [MemoryLeakFix] Currently enabled memory leak fixes: [biomeTemperatureLeak]
+[21:39:20] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[21:39:21] [main/WARN]: COM exception: Invalid Class Win32_Processor
+[21:39:21] [main/WARN]: COM exception: Invalid Class Win32_Processor
+[21:39:21] [main/WARN]: COM exception: Invalid Class Win32_VideoController
+[21:39:21] [main/WARN]: COM exception: Invalid Class Win32_PhysicalMemory
+[21:39:21] [main/WARN]: Method overwrite conflict for getCustomData in porting_lib_entity.mixins.json:EntityMixin from mod porting_lib_entity, previously written by com.blackgear.platform.core.mixin.fabric.EntityMixin. Skipping method.
+[21:39:24] [main/INFO]: Registered azurelib config for auto-sync function
+[21:39:24] [main/INFO]: [Chalk 2.2.1-release.1] Initializing Chalk...
+[21:39:24] [main/INFO]: [Chalk 2.2.1-release.1] Registering blocks and items...
+[21:39:24] [main/INFO]: [Chalk 2.2.1-release.1] Finished initializing Chalk!
+[21:39:25] [main/INFO]: Loading Collective version 8.13.
+[21:39:26] [main/WARN]: Encountered duplicate API provider registration for item: minecraft:bucket
+[21:39:26] [main/WARN]: Encountered duplicate API provider registration for item: minecraft:glass_bottle
+[21:39:26] [main/WARN]: Encountered duplicate API provider registration for item: minecraft:glass_bottle
+[21:39:26] [main/WARN]: Encountered duplicate API provider registration for item: minecraft:bucket
+[21:39:26] [main/WARN]: Encountered duplicate API provider registration for item: minecraft:bucket
+[21:39:26] [main/INFO]: Initializing CreateCopperAndZincMod
+[21:39:26] [main/INFO]: Initializing CreateUltimateFactoryMod
+[21:39:26] [main/WARN]: Tried to register an overly high cookTime: 57600 > 32767! (air)
+[21:39:26] [main/INFO]: [STDOUT]: Create Crafts & Additions Initialized!
+[21:39:26] [main/INFO]: Registering items for Create Deco
+[21:39:26] [main/INFO]: Registering blocks for Create Deco
+[21:39:26] [main/INFO]: Create Deco is accessing Porting Lib on a Fabric server!
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: placard tooltip was null
+[21:39:26] [main/INFO]: Initializing Decocraft mod
+[21:39:26] [main/INFO]: [STDOUT]: Starting Decofabric block registration...
+[21:39:26] [main/INFO]: [STDOUT]: Starting batched async model loading for 614 entries...
+[21:39:26] [main/INFO]: [STDOUT]: Loading 287 unique models in batches of 50
+[21:39:26] [main/INFO]: [STDOUT]: Loading batch 1/6 (50 models)
+[21:39:26] [main/INFO]: [STDOUT]: Loading batch 2/6 (50 models)
+[21:39:26] [main/INFO]: [STDOUT]: Loading batch 3/6 (50 models)
+[21:39:26] [main/INFO]: [STDOUT]: Loading batch 4/6 (50 models)
+[21:39:26] [main/INFO]: [STDOUT]: Loading batch 5/6 (50 models)
+[21:39:27] [main/INFO]: [STDOUT]: Loading batch 6/6 (37 models)
+[21:39:27] [main/INFO]: [STDOUT]: Successfully cached 287 models
+[21:39:27] [main/INFO]: [STDOUT]: Model loading completed in 492ms
+[21:39:27] [main/INFO]: [STDOUT]: Decofabric block registration complete - processed 614 entries in 503ms
+[21:39:27] [main/INFO]: [STDOUT]: DEBUG: ModuleItems.initialize() starting with 614 blocks
+[21:39:27] [main/INFO]: Decocraft mod initialization complete
+[21:39:27] [main/ERROR]: No data fixer registered for decorative_blocks:dummy
+[21:39:27] [main/ERROR]: No data fixer registered for dragon
+[21:39:27] [main/INFO]: [Enhanced Quarries] Initializing
+[21:39:27] [main/INFO]: Registering C2S receiver with id enhanced_quarries:blueprint_name
+[21:39:27] [main/INFO]: Registering C2S receiver with id estrogen:dash
+[21:39:27] [main/INFO]: Registering C2S receiver with id estrogen:dashparticles
+[21:39:27] [main/INFO]: Registering Item Groups for fishingparadise
+[21:39:27] [main/INFO]: Registering Mod Items for fishingparadise
+[21:39:27] [main/ERROR]: No data fixer registered for biomesoplenty:boat
+[21:39:27] [main/ERROR]: No data fixer registered for biomesoplenty:chest_boat
+[21:39:27] [main/ERROR]: No data fixer registered for anomaly
+[21:39:27] [main/INFO]: Initializing ServerSide Packet Registries
+[21:39:28] [main/INFO]: -------------------------------
+
+[21:39:28] [main/INFO]: An update for Koala Lib has been detected!
+[21:39:28] [main/INFO]: You can download the latest version of Koala Lib here: 
+https://cdn.modrinth.com/data/pT62pJGg/versions/lTidm0eu/koalalib-1.2.13.jar
+[21:39:28] [main/INFO]: 
+-------------------------------
+
+[21:39:28] [main/INFO]: KoalaLib finished Loading
+[21:39:28] [main/INFO]: Definitely not up to no good
+[21:39:28] [main/INFO]: Modern Industrialization setup done!
+[21:39:28] [main/INFO]: This custom packet isn't supported by Gadget - Add support via DrawPacketHandler.EVENT
+[21:39:29] [main/INFO]: Registered bogey styles from railways
+[21:39:29] [main/INFO]: Registering data fixers
+[21:39:29] [main/INFO]: 0 Datafixer optimizations took 0 milliseconds
+[21:39:29] [main/INFO]: Registering tracks for Hex Casting
+[21:39:29] [main/INFO]: Registering tracks for Oh The Biomes You'll Go
+[21:39:29] [main/INFO]: Registering tracks for Blue Skies
+[21:39:29] [main/INFO]: Registering tracks for Twilight Forest
+[21:39:29] [main/INFO]: Registering tracks for Biomes O' Plenty
+[21:39:29] [main/INFO]: TechReborn setup done!
+[21:39:29] [main/INFO]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[21:39:29] [main/INFO]: Registered region minecraft:nether to index 0 for type NETHER
+[21:39:29] [main/INFO]: Registered region biomesoplenty:overworld_primary to index 1 for type OVERWORLD
+[21:39:29] [main/INFO]: Registered region biomesoplenty:overworld_secondary to index 2 for type OVERWORLD
+[21:39:29] [main/INFO]: Registered region biomesoplenty:overworld_rare to index 3 for type OVERWORLD
+[21:39:29] [main/INFO]: Registered region biomesoplenty:nether_common to index 1 for type NETHER
+[21:39:29] [main/INFO]: Registered region biomesoplenty:nether_rare to index 2 for type NETHER
+[21:39:29] [main/INFO]: Registered region vanillabackport:overworld to index 4 for type OVERWORLD
+[21:39:29] [main/ERROR]: No data fixer registered for creaking
+[21:39:29] [main/ERROR]: No data fixer registered for happy_ghast
+[21:39:29] [main/ERROR]: No data fixer registered for pale_oak_boat
+[21:39:29] [main/ERROR]: No data fixer registered for pale_oak_chest_boat
+[21:39:29] [main/ERROR]: No data fixer registered for armadillo
+[21:39:29] [main/INFO]: Got request to register class com.sk89q.worldedit.fabric.FabricPlatform with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@61948c49]
+[21:39:29] [main/INFO]: WorldEdit for Fabric (version 7.2.15+6463-5ca4dff) is loaded
+[21:39:29] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[21:39:30] [main/INFO]: [fabric-registry-sync] Loaded registry data [file 1/4]
+[21:39:30] [main/INFO]: Registering commands with com.sk89q.worldedit.fabric.FabricPlatform
+[21:39:31] [main/ERROR]: Parsing error loading recipe justarecipe:crying_obsidian_from_onions
+com.google.gson.JsonSyntaxException: Unknown item 'farmersdelight:onion'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/WARN]: Suspicious fluid amount in recipe [justarecipe:slime_mixing_lime]: 250
+[21:39:31] [main/ERROR]: Parsing error loading recipe create:cutting/compat/biomesoplenty/stripped_cherry_log
+com.google.gson.JsonSyntaxException: Unknown item 'biomesoplenty:stripped_cherry_log'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/ERROR]: Parsing error loading recipe createaddition:compat/immersiveengineering/item_application/reinforced_blast_brick
+com.google.gson.JsonSyntaxException: Unknown item 'immersiveengineering:blastbrick'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/WARN]: Suspicious fluid amount in recipe [justarecipe:slime_mixing]: 250
+[21:39:31] [main/ERROR]: Parsing error loading recipe create:cutting/compat/biomesoplenty/cherry_log
+com.google.gson.JsonSyntaxException: Unknown item 'biomesoplenty:cherry_log'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/ERROR]: Parsing error loading recipe railways:sequenced_assembly/track_biomesoplenty_cherry_narrow
+com.google.gson.JsonSyntaxException: Unknown item 'biomesoplenty:cherry_slab'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.readFromJson(SequencedAssemblyRecipeSerializer.java:32) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.fromJson(SequencedAssemblyRecipeSerializer.java:74) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.method_8121(SequencedAssemblyRecipeSerializer.java:14) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/WARN]: Your custom create:compacting recipe (create_ultimate_factory:f_compacting_veridium) has more item inputs (17) than supported (9).
+[21:39:31] [main/WARN]: Suspicious fluid amount in recipe [justarecipe:netherite_mixing]: 500
+[21:39:31] [main/ERROR]: Parsing error loading recipe create:cutting/compat/biomesoplenty/cherry_wood
+com.google.gson.JsonSyntaxException: Unknown item 'biomesoplenty:cherry_wood'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/WARN]: Suspicious fluid amount in recipe [justarecipe:blaze_burner_mixing]: 1000
+[21:39:31] [main/WARN]: Suspicious fluid amount in recipe [justarecipe:blaze_burner_evaporate_mixing]: 1000
+[21:39:31] [main/ERROR]: Parsing error loading recipe netherrrack_recipe:netherrack_fanblasting
+com.google.gson.JsonSyntaxException: Invalid or unsupported recipe type 'create:blasting'
+	at net.minecraft.class_1863.method_17875(class_1863.java:134) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:134) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/ERROR]: Parsing error loading recipe createaddition:compat/immersiveengineering/item_application/leaded_concrete
+com.google.gson.JsonSyntaxException: Unknown item 'immersiveengineering:concrete'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/ERROR]: Parsing error loading recipe create:cutting/compat/biomesoplenty/stripped_cherry_wood
+com.google.gson.JsonSyntaxException: Unknown item 'biomesoplenty:stripped_cherry_wood'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/ERROR]: Parsing error loading recipe railways:sequenced_assembly/track_biomesoplenty_cherry_wide
+com.google.gson.JsonSyntaxException: Unknown item 'biomesoplenty:cherry_slab'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.readFromJson(ProcessingRecipeSerializer.java:66) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.fromJson(ProcessingRecipeSerializer.java:154) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.recipe.ProcessingRecipeSerializer.method_8121(ProcessingRecipeSerializer.java:21) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedRecipe.fromJson(SequencedRecipe.java:49) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.readFromJson(SequencedAssemblyRecipeSerializer.java:36) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.fromJson(SequencedAssemblyRecipeSerializer.java:74) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.method_8121(SequencedAssemblyRecipeSerializer.java:14) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/WARN]: Suspicious fluid amount in recipe [justarecipe:slime_mixing_lime_dough]: 250
+[21:39:31] [main/WARN]: Suspicious fluid amount in recipe [justarecipe:slime_mixing_dough]: 250
+[21:39:31] [main/ERROR]: Parsing error loading recipe railways:sequenced_assembly/track_biomesoplenty_cherry
+com.google.gson.JsonSyntaxException: Unknown item 'biomesoplenty:cherry_slab'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:407) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_52177(class_1856.java:135) ~[server-intermediary.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.readFromJson(SequencedAssemblyRecipeSerializer.java:32) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.fromJson(SequencedAssemblyRecipeSerializer.java:74) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at com.simibubi.create.content.processing.sequenced.SequencedAssemblyRecipeSerializer.method_8121(SequencedAssemblyRecipeSerializer.java:14) ~[create-fabric-0.5.1-d-build.1161+mc1.20.1.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:739) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:503) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.4.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server-mc.1.20.1-loader.0.18.4-launcher.1.1.1.jar:1.1.1]
+[21:39:31] [main/INFO]: Loaded 77 recipes
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_step_from_conversion: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_slice_from_conversion: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_slab_from_steps: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_panel_from_conversion: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_block_from_slabs: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_vertical_step_from_conversion: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_catwalk: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_box: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_panel_from_half_panels: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_slab_from_beams: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_trapdoor_from_conversion: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_vertical_slice_from_conversion: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/ERROR]: Parsing error loading custom advancement copycats:recipes/crafting/copycat_slab_from_panels: Missing criteria, expected to find a JsonObject
+[21:39:31] [main/INFO]: Loaded 5931 advancements
+[21:39:31] [main/INFO]: Loaded 9 turtle upgrades
+[21:39:31] [main/INFO]: Loaded 3 pocket computer upgrades
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=motor_max_input, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=motor_capacity, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=generator_max_output, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=generator_capacity, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=small_connector_max_input, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=small_connector_max_output, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=small_light_connector_consumption, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=large_connector_max_input, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=large_connector_max_output, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=accumulator_max_input, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=accumulator_max_output, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=accumulator_capacity, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=pei_max_input, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=pei_max_output, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=tesla_coil_max_input, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=tesla_coil_charge_rate, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=tesla_coil_recipe_charge_rate, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=tesla_coil_capacity, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/WARN]: Cannot find suitable entry for key=tesla_coil_hurt_energy_required, type=java.lang.Long in config=createaddition:COMMON
+[21:39:31] [main/INFO]: Config spec loading complete, found 10 configs from 6 mods.
+[21:39:31] [main/INFO]: Successfully reload 8 server config(s).
+[21:39:33] [main/INFO]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[21:39:33] [main/INFO]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[21:39:33] [main/INFO]: Applied 6445 biome modifications to 234 of 234 new biomes in 89.30 ms
+[21:39:33] [Server thread/INFO]: Loading config from .\world\serverconfig\computercraft-server.toml
+[21:39:33] [Server thread/ERROR]: Registry 'minecraft:wolf_sound_variant' was empty after loading
+[21:39:33] [Server thread/ERROR]: Registry 'minecraft:cow_variant' was empty after loading
+[21:39:33] [Server thread/ERROR]: Registry 'minecraft:chicken_variant' was empty after loading
+[21:39:33] [Server thread/ERROR]: Registry 'minecraft:pig_variant' was empty after loading
+[21:39:33] [Server thread/ERROR]: Registry 'minecraft:wolf_variant' was empty after loading
+[21:39:33] [Server thread/INFO]: Starting minecraft server version 1.20.1
+[21:39:33] [Server thread/INFO]: Loading properties
+[21:39:33] [Server thread/INFO]: Default game type: SURVIVAL
+[21:39:33] [Server thread/INFO]: Generating keypair
+[21:39:33] [Server thread/INFO]: Starting Minecraft server on *:25565
+[21:39:33] [Server thread/INFO]: Using default channel type
+[21:39:33] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[21:39:33] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[21:39:33] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[21:39:33] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[21:39:33] [Server thread/INFO]: Preparing level "world"
+[21:39:36] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[21:39:37] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[21:39:37] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[21:39:37] [Worker-Main-2/INFO]: Preparing spawn area: 0%
+[21:39:37] [Worker-Main-4/INFO]: Preparing spawn area: 0%
+[21:39:38] [Worker-Main-1/INFO]: Preparing spawn area: 1%
+[21:39:38] [Server thread/INFO]: Time elapsed: 2416 ms
+[21:39:38] [Server thread/INFO]: Done (4.529s)! For help, type "help"
+[21:39:38] [Server thread/INFO]: NioDatagramChannel UDP server is started on /[0:0:0:0:0:0:0:0]:25565
+[21:40:12] [Server thread/INFO]: [Handshake] Sending channel query
+[21:40:12] [Netty Server IO #1/INFO]: [Handshake] Receiving client channels
+[21:40:12] [Netty Server IO #1/INFO]: [Handshake] Handshake completed successfully
+[21:40:13] [Server thread/INFO]: ganmorlincor[/192.168.31.163:60777] logged in with entity id 38 at (165.452843620422, 25.0, -833.6127197116342)
+[21:40:13] [Server thread/INFO]: Sending server config values to client
+[21:40:13] [Netty Server IO #1/INFO]: Receiving client config
+[21:40:13] [Server thread/INFO]: ganmorlincor joined the game
+[21:40:13] [Netty Server IO #1/INFO]: [STDOUT]: SAVE DIR: .\config
+[21:40:13] [Netty Server IO #1/INFO]: [STDOUT]: SAVE DIR: .\config\WildfireGender
+[21:40:19] [Server thread/INFO]: [Handshake] Sending channel query
+[21:40:19] [Netty Server IO #2/INFO]: [Handshake] Receiving client channels
+[21:40:19] [Netty Server IO #2/INFO]: [Handshake] Handshake completed successfully
+[21:40:19] [Server thread/INFO]: bannie173[/5.165.192.55:48818] logged in with entity id 212 at (136.10019359391677, 90.0, -64.22814991711918)
+[21:40:19] [Server thread/INFO]: Sending server config values to client
+[21:40:19] [Server thread/INFO]: bannie173 joined the game
+[21:40:19] [Netty Server IO #2/INFO]: Receiving client config
+[21:40:20] [Netty Server IO #2/INFO]: [STDOUT]: SAVE DIR: .\config
+[21:40:20] [Netty Server IO #2/INFO]: [STDOUT]: SAVE DIR: .\config\WildfireGender
+[21:40:36] [Server thread/INFO]: [Handshake] Sending channel query
+[21:40:36] [Netty Server IO #4/INFO]: [Handshake] Receiving client channels
+[21:40:36] [Netty Server IO #4/INFO]: [Handshake] Handshake completed successfully
+[21:40:36] [Server thread/INFO]: majestro_1800[/95.84.27.5:59170] logged in with entity id 383 at (94.35590400411336, 106.17685937506424, -763.8919067907965)
+[21:40:36] [Server thread/INFO]: Sending server config values to client
+[21:40:36] [Server thread/INFO]: majestro_1800 joined the game
+[21:40:36] [Netty Server IO #4/INFO]: Receiving client config
+[21:40:37] [Netty Server IO #4/INFO]: [STDOUT]: SAVE DIR: .\config
+[21:40:37] [Netty Server IO #4/INFO]: [STDOUT]: SAVE DIR: .\config\WildfireGender
+[21:41:04] [Server thread/INFO]: [Not Secure] <majestro_1800> Ган, выходи, я приехал
+[21:42:34] [Server thread/INFO]: Made ganmorlincor a server operator
+[21:42:45] [Server thread/INFO]: [Not Secure] <ganmorlincor> я забыл что я не gan
+[21:42:55] [Server thread/INFO]: [Not Secure] <majestro_1800> Нет, ты Ган
+[21:42:59] [Server thread/INFO]: [Not Secure] <majestro_1800> Ну ладно
+[21:43:05] [Server thread/INFO]: [Not Secure] <majestro_1800> Магамед, выходи!
+[21:43:09] [Server thread/INFO]: [Not Secure] <majestro_1800> Я с миром
+[21:43:28] [Server thread/INFO]: [Not Secure] <ganmorlincor> напиши команду я забыл
+[21:43:59] [Server thread/INFO]: [Not Secure] <majestro_1800> "/gamerule keepInventory true"
+[21:44:03] [Server thread/INFO]: [Not Secure] <majestro_1800> Вроде так
+[21:44:11] [Server thread/INFO]: [ganmorlincor: Gamerule keepInventory is now set to: true]
+[21:44:42] [Server thread/INFO]: bannie173 was fireballed by Blaze
+[21:44:48] [Server thread/INFO]: [Not Secure] <majestro_1800> F
+[21:44:48] [Server thread/INFO]: [Not Secure] <bannie173> Всё
+[21:44:52] [Server thread/INFO]: [Not Secure] <ganmorlincor> F
+[21:44:59] [Server thread/INFO]: [Not Secure] <bannie173> Вещи задеспавнились
+[21:45:04] [Server thread/INFO]: [Not Secure] <ganmorlincor> :)
+[21:45:08] [Server thread/INFO]: [Not Secure] <bannie173> Нахуй
+[21:45:08] [Server thread/INFO]: [Not Secure] <majestro_1800> О нет
+[21:45:11] [Server thread/INFO]: bannie173 lost connection: Disconnected
+[21:45:11] [Server thread/INFO]: bannie173 left the game
+[21:45:26] [Server thread/INFO]: [Not Secure] <majestro_1800> Магамед, я больше не с миром
+[21:45:34] [Server thread/INFO]: [Not Secure] <ganmorlincor> так шяс git фигану
+[21:45:37] [Server thread/INFO]: [Not Secure] <ganmorlincor> ЧЕ!!!
+[21:47:21] [Server thread/WARN]: majestro_1800 moved too quickly! 0.1409779922373957,-3.0616531534543014,10.174965843100097
+[21:51:20] [Server thread/INFO]: [Not Secure] <ganmorlincor> ало
+[21:52:19] [Server thread/INFO]: majestro_1800 was killed
+[21:52:19] [Server thread/INFO]: Killed majestro_1800
+[21:57:00] [Server thread/INFO]: Stopping the server
+[21:57:00] [Server thread/INFO]: UDP server is stopped
+[21:57:00] [Server thread/INFO]: Stopping server
+[21:57:00] [Server thread/INFO]: Saving players
+[21:57:00] [Server thread/INFO]: Saving worlds
+[21:57:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:57:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:57:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:57:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[21:57:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[21:57:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[21:57:00] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

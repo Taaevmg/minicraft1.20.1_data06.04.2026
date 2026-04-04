@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "e1e75f49-a64a-3241-a2f7-d22342642bcd",
+    "name": "ganmorlincor",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "3010ad4b-4839-320c-8823-e76dcd98afe6",
+    "name": "gan",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]
