@@ -232,6 +232,7 @@
       "volcano": "2026-03-29 10:25:06 +0400",
       "rocky_rainforest": "2026-03-31 21:59:28 +0400",
       "pasture": "2026-04-03 23:05:16 +0400",
+      "volcanic_plains": "2026-04-04 22:29:47 +0400",
       "lavender_field": "2026-04-03 23:05:12 +0400",
       "prairie": "2026-04-03 23:04:56 +0400",
       "undergrowth": "2026-04-04 00:10:05 +0400",
@@ -678,10 +679,12 @@
       "minecraft:stony_shore": "2026-03-31 21:55:04 +0400",
       "minecraft:cold_ocean": "2026-04-03 23:10:49 +0400",
       "minecraft:forest": "2026-04-03 23:12:02 +0400",
+      "minecraft:lush_caves": "2026-04-04 22:28:11 +0400",
       "minecraft:ocean": "2026-04-03 23:08:41 +0400",
       "minecraft:jungle": "2026-04-04 10:43:18 +0400",
       "minecraft:warm_ocean": "2026-03-31 21:59:56 +0400",
       "minecraft:deep_lukewarm_ocean": "2026-03-31 22:07:25 +0400",
+      "minecraft:flower_forest": "2026-04-04 22:32:30 +0400",
       "minecraft:deep_dark": "2026-04-03 22:06:57 +0400"
     },
     "done": false
@@ -6971,6 +6974,90 @@
   "createdeco:recipes/decorations/copper_catwalk_railing_from_stonecutting": {
     "criteria": {
       "has_item": "2026-04-04 21:15:03 +0400"
+    },
+    "done": true
+  },
+  "techreborn:recipes/extractor/paper_from_enchanted_book": {
+    "criteria": {
+      "has_enchanted_book": "2026-04-04 22:34:50 +0400"
+    },
+    "done": true
+  },
+  "techreborn:recipes/industrial_grinder/diamond_dust_from_smithing_template_with_water": {
+    "criteria": {
+      "has_tag_minecraft_trim_templates": "2026-04-04 22:33:25 +0400"
+    },
+    "done": true
+  },
+  "techreborn:recipes/centrifuge/nether_wart": {
+    "criteria": {
+      "has_nether_wart": "2026-04-04 22:33:51 +0400"
+    },
+    "done": true
+  },
+  "minecraft:nether/obtain_blaze_rod": {
+    "criteria": {
+      "blaze_rod": "2026-04-04 22:34:28 +0400"
+    },
+    "done": true
+  },
+  "techreborn:recipes/industrial_grinder/diamond_dust_from_trim_template_with_water": {
+    "criteria": {
+      "has_tag_minecraft_trim_templates": "2026-04-04 22:33:25 +0400"
+    },
+    "done": true
+  },
+  "techreborn:recipes/industrial_grinder/diamond_dust_from_trim_template_with_mercury": {
+    "criteria": {
+      "has_tag_minecraft_trim_templates": "2026-04-04 22:33:25 +0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/rib_armor_trim_smithing_template": {
+    "criteria": {
+      "has_rib_armor_trim_smithing_template": "2026-04-04 22:33:25 +0400"
+    },
+    "done": true
+  },
+  "techreborn:recipes/industrial_grinder/diamond_dust_from_smithing_template_with_mercury": {
+    "criteria": {
+      "has_tag_minecraft_trim_templates": "2026-04-04 22:33:25 +0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/rib_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-04-04 22:33:25 +0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/nether_wart_block": {
+    "criteria": {
+      "has_nether_wart": "2026-04-04 22:33:51 +0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_nether_bricks": {
+    "criteria": {
+      "has_nether_wart": "2026-04-04 22:33:51 +0400"
+    },
+    "done": true
+  },
+  "techreborn:recipes/extractor/gunpowder_from_tnt": {
+    "criteria": {
+      "has_tnt": "2026-04-04 22:40:54 +0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/blaze_powder": {
+    "criteria": {
+      "has_blaze_rod": "2026-04-04 22:34:28 +0400"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/brewing_stand": {
+    "criteria": {
+      "has_blaze_rod": "2026-04-04 22:34:28 +0400"
     },
     "done": true
   },
